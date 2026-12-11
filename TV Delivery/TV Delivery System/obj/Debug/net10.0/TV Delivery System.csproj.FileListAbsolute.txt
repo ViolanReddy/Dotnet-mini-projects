@@ -1,0 +1,98 @@
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/bin/Debug/net10.0/appsettings.Development.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/bin/Debug/net10.0/appsettings.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/bin/Debug/net10.0/TV Delivery System.staticwebassets.runtime.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/bin/Debug/net10.0/TV Delivery System.staticwebassets.endpoints.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/bin/Debug/net10.0/TV Delivery System
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/bin/Debug/net10.0/TV Delivery System.deps.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/bin/Debug/net10.0/TV Delivery System.runtimeconfig.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/bin/Debug/net10.0/TV Delivery System.dll
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/bin/Debug/net10.0/TV Delivery System.pdb
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/rpswa.dswa.cache.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/TV Delivery System.GeneratedMSBuildEditorConfig.editorconfig
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/TV Delivery System.AssemblyInfoInputs.cache
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/TV Delivery System.AssemblyInfo.cs
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/TV Delivery System.csproj.CoreCompileInputs.cache
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/TV Delivery System.MvcApplicationPartsAssemblyInfo.cache
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/TV Delivery System.RazorAssemblyInfo.cache
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/TV Delivery System.RazorAssemblyInfo.cs
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/TV Delivery System.sourcelink.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/rjimswa.dswa.cache.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/rjsmrazor.dswa.cache.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/rjsmcshtml.dswa.cache.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/scopedcss/bundle/TV Delivery System.styles.css
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/scopedcss/projectbundle/TV Delivery System.bundle.scp.css
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/n7p3upci87-{0}-b9sayid5wm-b9sayid5wm.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/d7yk7fx72o-{0}-61n19gt1b8-61n19gt1b8.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/sdk6m3kktt-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/ctjzumxbor-{0}-bqjiyaj88i-bqjiyaj88i.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/gpjxlf2uxh-{0}-c2jlpeoesf-c2jlpeoesf.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/1l7tpg67s2-{0}-erw9l3u2r3-erw9l3u2r3.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/m77ap3u33h-{0}-aexeepp0ev-aexeepp0ev.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/xkagd7shpm-{0}-d7shbmvgxk-d7shbmvgxk.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/xlg2kzhk9d-{0}-ausgxo2sd3-ausgxo2sd3.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/rwhewgxdlx-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/fyrubqbtkp-{0}-cosvhxvwiu-cosvhxvwiu.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/z6jxazse4w-{0}-ub07r2b239-ub07r2b239.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/44ogpffbuc-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/efhuidtnbl-{0}-b7pk76d08c-b7pk76d08c.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/1gub33w3sh-{0}-fsbi9cje9m-fsbi9cje9m.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/2sewr25osp-{0}-rzd6atqjts-rzd6atqjts.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/mls8ewzc6m-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/wtcdxqt2t9-{0}-dxx9fxp4il-dxx9fxp4il.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/gv7kf66yto-{0}-jd9uben2k1-jd9uben2k1.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/bsjtbz38z8-{0}-khv3u5hwcm-khv3u5hwcm.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/0k3rst1icp-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/8it84e2ez0-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/47rih109id-{0}-c2oey78nd0-c2oey78nd0.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/bbmyr2sgrt-{0}-tdbxkamptv-tdbxkamptv.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/yjmmt3m98f-{0}-j5mq2jizvt-j5mq2jizvt.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/qnm1bgeesm-{0}-06098lyss8-06098lyss8.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/xchzesneil-{0}-nvvlpmu67g-nvvlpmu67g.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/8e9ytvz6b5-{0}-s35ty4nyc5-s35ty4nyc5.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/7buu6dvx81-{0}-pj5nd1wqec-pj5nd1wqec.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/amcxh980pr-{0}-46ein0sx1k-46ein0sx1k.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/n081xrr3nc-{0}-v0zj4ognzu-v0zj4ognzu.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/aww9rypj28-{0}-37tfw0ft22-37tfw0ft22.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/wt2jiaqgcv-{0}-hrwsygsryq-hrwsygsryq.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/k8mhsxdym2-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/wc29s6ome2-{0}-ft3s53vfgj-ft3s53vfgj.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/bqc5rvsszs-{0}-6cfz1n2cew-6cfz1n2cew.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/vcuovkk9e3-{0}-6pdc2jztkx-6pdc2jztkx.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/7tus20qw31-{0}-493y06b0oq-493y06b0oq.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/6ifktn5wum-{0}-iovd86k7lj-iovd86k7lj.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/sze72goxbm-{0}-vr1egmr9el-vr1egmr9el.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/i8v5s4nzzl-{0}-kbrnm935zg-kbrnm935zg.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/jg2h35a6sq-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/5zi53gnok2-{0}-y7v9cxd14o-y7v9cxd14o.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/huaucilrhh-{0}-notf2xhcfb-notf2xhcfb.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/qd1z9471n2-{0}-h1s4sie4z3-h1s4sie4z3.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/d7dpri4dho-{0}-63fj8s7r0e-63fj8s7r0e.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/ud5lui9jir-{0}-0j3bgjxly4-0j3bgjxly4.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/q9k244cn30-{0}-47otxtyo56-47otxtyo56.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/p74kzqrp4z-{0}-4v8eqarkd7-4v8eqarkd7.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/23bo26d8v0-{0}-356vix0kms-356vix0kms.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/xl9dbkrnu1-{0}-83jwlth58m-83jwlth58m.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/ednlabuuft-{0}-mrlpezrjn3-mrlpezrjn3.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/n9kvd9pcwn-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/pldvvsevw7-{0}-ag7o75518u-ag7o75518u.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/7ufb92iowb-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/wvydhmqxpx-{0}-0i3buxo5is-0i3buxo5is.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/3v5ond17sc-{0}-o1o13a6vjx-o1o13a6vjx.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/kqmsx7j57c-{0}-ttgo8qnofa-ttgo8qnofa.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/771boxtvcx-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/mkwxzbkh1v-{0}-muycvpuwrr-muycvpuwrr.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/4thgwz86bn-{0}-87fc7y1x7t-87fc7y1x7t.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/irmif1lqdg-{0}-mlv21k5csn-mlv21k5csn.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/dedyjujhol-{0}-3kj1f2gx6g-3kj1f2gx6g.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/compressed/0mhj716ahs-{0}-3kj1f2gx6g-3kj1f2gx6g.gz
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/staticwebassets.build.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/staticwebassets.build.json.cache
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/staticwebassets.development.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/staticwebassets.build.endpoints.json
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/swae.build.ex.cache
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/TV Delivery System.dll
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/refint/TV Delivery System.dll
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/TV Delivery System.pdb
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/TV Delivery System.genruntimeconfig.cache
+/Users/violanr/Desktop/Dotnet Learning/Dotnet-mini-projects/TV Delivery/TV Delivery System/obj/Debug/net10.0/ref/TV Delivery System.dll
