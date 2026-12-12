@@ -1,6 +1,6 @@
 using System.ComponentModel.DataAnnotations;
 
-namespace TVDelivery.Models
+namespace TVDeliverySystem.Models
 {
     public class TVDelivery
     {   
