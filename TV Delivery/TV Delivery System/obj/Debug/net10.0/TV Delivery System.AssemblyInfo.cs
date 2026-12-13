@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TV Delivery System")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+de5de65f93bdc2fb28d6e39f29bab8384af51744")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+76d7276ea642315c4bb70ee25c37de3307e4803d")]
 [assembly: System.Reflection.AssemblyProductAttribute("TV Delivery System")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TV Delivery System")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

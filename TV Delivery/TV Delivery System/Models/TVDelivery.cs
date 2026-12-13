@@ -5,7 +5,7 @@ namespace TVDeliverySystem.Models
     public class TVDelivery
     {   
         [Required(ErrorMessage = "Please select a TV Type.")]
-        public string TvType { get; set; } = string.Empty;
+        public string TVType { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Please enter the TV Price.")]
         [Range(typeof(decimal), "0.01", "1000000", 
